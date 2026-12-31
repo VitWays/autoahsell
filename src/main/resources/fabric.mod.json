@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autoah",
+  "version": "${version}",
+  "name": "Auto AH Seller",
+  "description": "Tu dong lay vat pham tu kho do hoac /orders, track gia /ah va treo ban.",
+  "license": "CC0-1.0",
+  "icon": "assets/autoah/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.autoah.AutoAhMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
