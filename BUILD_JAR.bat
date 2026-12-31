@@ -1,6 +1,6 @@
 @echo off
 cd /d "%~dp0"
-set "JDK21=C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot"
+set "JDK21=C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot"
 if exist "%JDK21%\bin\javac.exe" (
     set "JAVA_HOME=%JDK21%"
 )
